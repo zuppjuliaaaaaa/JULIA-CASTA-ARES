@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click Counter</title>
+    <style>
+        *{
+            margin: 0
+            padding: 0
+            box-sizing: border-box;
+        }
+        main{
+            flex-direction: column;
+            background-color: #4d6aca;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            
+
+            button{
+                font-size: 2em;
+                font-weight: bold;
+                border-radius: 100px;
+                border: none;
+            }
+
+            h1 {
+
+                color: crimson;
+            }
+
+
+
+
+        }
+
+
+
+    </style>
+
+
+
+
+
+</head>
+<body>
+    <main>
+        <h1 id="messageText">.</h1>
+        <h1 id="counterText">0</h1>
+        <button onclick="clickHandler()"> Click Me</button>
+    </main>
+    <script>
+        let clickCounter = 0;
+        let messageText = document.querySelector("#messageText");
+        let counterText = document.querySelector("#counterText");
+
+        function clickHandler() {
+            clickCounter++;
+            counterText.innerHTML = clickCounter;
+            if (clickCounter <=5){
+                messageText.innerHTML = "Less than or equal to 5";
+            }
+            else if (clickCounter >=6 && clickCounter <=10){
+                messageText.innerHTML = "Less than or equal to 10";
+            }
+            else if (clickCounter >=11 && clickCounter <=15){
+                messageText.innerHTML = "More than 10";
+            }
+            else  {
+                messageText.innerHTML = "Maximum clicks reached";
+            }
+        }
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>
